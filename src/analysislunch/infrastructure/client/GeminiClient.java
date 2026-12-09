@@ -26,7 +26,7 @@ public class GeminiClient implements AiClient {
     private static final String API_URL_TEXT =
         "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent";
     private static final String API_URL_IMAGE =
-        "https://generativelanguage.googleapis.com/v1beta/models/gemini-nano-banana-2.1:generateContent";
+        "https://generativelanguage.googleapis.com/v1beta/models/gemini-nano-banana-3:generateContent";
     private static final String TEMP_GENERATED_FILE = "generated_food.png";
     private static final String MIME_TYPE_JPEG = "image/jpeg";
     private static final String MIME_TYPE_PNG = "image/png";
